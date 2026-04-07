@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋 I'm Angela
 
-<!--
-**AngelaMiniello/AngelaMiniello** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer  
+🎨 Passionate about UX/UI  
+🚀 Building modern and user-friendly web experiences  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+- Frontend: React, Next.js, TypeScript, Tailwind CSS  
+- Backend: Node.js, NestJS  
+- Database: PostgreSQL  
+- Tools: Figma, Git, GitHub  
+
+---
+
+## 📌 Featured Projects
+
+### 🔹 GoSafe
+Marketplace platform connecting adventurers with instructors.  
+- Role-based dashboards (User / Instructor / Admin)  
+- Multi-step instructor registration  
+- Authentication & protected routes  
+
+### 🔹 Appointment Manager
+Fullstack app to manage appointments with validations and scheduling system.  
+
+---
+
+## 📫 Contact
+
+- Email: angela.min03@gmail.com  
+- LinkedIn: https://linkedin.com/in/angela-miniello/ 
+
+---
+
+✨ Always learning and improving
