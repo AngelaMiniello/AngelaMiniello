@@ -1,3 +1,5 @@
+![Banner](Recurso4.png)
+
 # Hi 👋 I'm Angela
 
 💻 Frontend Developer  
