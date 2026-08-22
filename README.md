@@ -1,4 +1,4 @@
-![Banner](Recurso4.png)
+![Banner](fsdev.png)
 
 # Hi 👋 I'm Angela
 
