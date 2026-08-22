@@ -2,7 +2,7 @@
 
 # Hi 👋 I'm Angela
 
-💻 Frontend Developer  
+💻 Full Stack Developer  
 🎨 Passionate about UX/UI  
 🚀 Building modern and user-friendly web experiences  
 
